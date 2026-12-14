@@ -13,7 +13,7 @@ const FONT_URL_TEXT = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotes
 const POLAROIDS = [
   { src: '/media/lucie-frais-bordeaux.webp', caption: 'Tourny Bordeaux', alt: 'Cabane Lucie, place de Tourny à Bordeaux', box: [10, 11.41, 353.25, 331.43], photo: [300, 230], rotate: -5 },
   { src: '/media/lucie-frais-boe.webp', caption: 'Boé', alt: 'Cabane Lucie à Boé', box: [323.91, 10, 313.39, 393.18], photo: [260, 300], rotate: 4 },
-  { src: '/media/lucie-passage.png', caption: 'Le Passage', alt: 'Cabane Lucie au Passage', box: [9.74, 372, 338.06, 305.27], photo: [300, 220], rotate: 2 },
+  { src: '/media/lucie-passage.webp', caption: 'Le Passage', alt: 'Cabane Lucie au Passage', box: [9.74, 372, 338.06, 305.27], photo: [300, 220], rotate: 2 },
 ]
 const LABEL = "L'enseigne"
 const HEADLINE = ['Lucie, un', 'lieu unique']
