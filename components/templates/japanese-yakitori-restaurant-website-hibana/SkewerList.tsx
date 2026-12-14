@@ -10,7 +10,7 @@ import { useState, useEffect, useRef, type CSSProperties, type ReactNode } from 
 import stores from '@/content-import/stores.json'
 const FONT_URL = 'https://use.typekit.net/ron0bxd.css'
 const FONT_URL_TEXT = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=Poppins:wght@400;600;700&display=swap'
-const MENU_IMAGE = '/media/image-top.webp'
+const MENU_IMAGE = '/media/menu-repas.webp'
 const FLAME_ICON = '/media/icons/icon-flame-light.svg'
 
 type Item = { name: string; price: string; description: string }

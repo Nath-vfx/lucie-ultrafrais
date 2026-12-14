@@ -16,8 +16,8 @@ const FONT_URL = 'https://use.typekit.net/ron0bxd.css'
 const FONT_URL_TEXT = 'https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=Poppins:wght@400;600;700&display=swap'
 
 /* Images + icons (CDN) */
-const HERO_IMAGE = '/media/image-top.webp'
-const HERO_IMAGE_HOVER = '/media/image-left.webp'
+const HERO_IMAGE = '/media/hero-repas.webp'
+const HERO_IMAGE_HOVER = '/media/hero-repas-hover.webp'
 const BAG_ICON = '/media/icons/icon-bag.svg'
 const AWARD_ICON = '/media/icons/icon-award.svg'
 
