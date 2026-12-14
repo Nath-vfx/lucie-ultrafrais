@@ -1,0 +1,394 @@
+[
+  {
+    "title": "Tourny",
+    "address": "2, place de Tourny, 33000 Bordeaux",
+    "lat": 44.84478474582946,
+    "lng": -0.5778068887595028,
+    "img": "lucie-bordeaux.png"
+  },
+  {
+    "title": "Boé",
+    "address": "4, allée Joseph Lacroix, 47550 Boé",
+    "lat": 44.179552474841636,
+    "lng": 0.6264143995650775,
+    "img": "lucie-boe.png"
+  },
+  {
+    "title": "Le Passage",
+    "address": "90, Chemin de Malakoff, 47520 Le Passage",
+    "lat": 44.16730472398541,
+    "lng": 0.6053285555323836,
+    "img": "lucie-passage.png"
+  },
+  {
+    "title": "Pitoys",
+    "address": "32 route de Pitoys, 64600 Anglet",
+    "lat": 43.46403684485987,
+    "lng": -1.5153431856138615,
+    "img": null
+  },
+  {
+    "title": "St Jean d'Illac",
+    "address": "3140 avenue de Bordeaux, 33127 St Jean d'Illac",
+    "lat": 44.81336586484422,
+    "lng": -0.7431316922842263,
+    "img": null
+  },
+  {
+    "title": "Wilson",
+    "address": "381 Boulevard du Président Wilson, 33200 Bordeaux",
+    "lat": 44.85301480812475,
+    "lng": -0.5943699953415441,
+    "img": null
+  },
+  {
+    "title": "Technopole Agen Garonne",
+    "address": "638 allée de la Seynes, 47310 St Colombe en Bruilhois",
+    "lat": 44.19422824280545,
+    "lng": 0.5419246130584402,
+    "img": null
+  },
+  {
+    "title": "Saint-Charles",
+    "address": "110 Rue St Charles, 75015 Paris",
+    "lat": 48.8450737401141,
+    "lng": 2.2839810430346814,
+    "img": null
+  },
+  {
+    "title": "Poissonnière",
+    "address": "8 Bd. Poissonnière, 75009 Paris",
+    "lat": 48.87109214616362,
+    "lng": 2.3472002263586003,
+    "img": null
+  },
+  {
+    "title": "Frères Bonies",
+    "address": "5 Rue des Frères Bonie, 33000 Bordeaux",
+    "lat": 44.837117476497156,
+    "lng": -0.579282303327992,
+    "img": null
+  },
+  {
+    "title": "Montaury",
+    "address": "1 Av. de Maignon - Esplanade Montaury, 64600 Anglet",
+    "lat": 43.481404040751045,
+    "lng": -1.5090050856128836,
+    "img": null
+  },
+  {
+    "title": "Mérignac",
+    "address": "9 rue Euclide, 33700 Mérignac",
+    "lat": 44.83055032703175,
+    "lng": -0.6696449501283219,
+    "img": null
+  },
+  {
+    "title": "Gaillac",
+    "address": "126 Av. Saint-Exupéry, 81600 Gaillac",
+    "lat": 43.89439135285577,
+    "lng": 1.8810424260687126,
+    "img": null
+  },
+  {
+    "title": "Talence",
+    "address": "230 route de Toulouse, 33400 Talence",
+    "lat": 44.80772690046462,
+    "lng": -0.5737032620814032,
+    "img": null
+  },
+  {
+    "title": "Verdun",
+    "address": "10 Place de Verdun, 81000 Albi",
+    "lat": 43.92011732802938,
+    "lng": 2.1398491836944786,
+    "img": null
+  },
+  {
+    "title": "Timbal",
+    "address": "2 rue Timbal, 81000 Albi",
+    "lat": 43.92758732112269,
+    "lng": 2.1474686708270725,
+    "img": null
+  },
+  {
+    "title": "Alex Raymond",
+    "address": "Place Alex Raymond, 31770 Colomiers",
+    "lat": 43.61064386980065,
+    "lng": 1.3342426970634862,
+    "img": null
+  },
+  {
+    "title": "Aucamville",
+    "address": "14 route du Fronton, 31140 Aucamville",
+    "lat": 43.66762033188537,
+    "lng": 1.4297354671586837,
+    "img": null
+  },
+  {
+    "title": "St Caprais",
+    "address": "2 Rue du Lac Bleu - CC St Caprais, 31240 L'Union",
+    "lat": 43.65591311433092,
+    "lng": 1.4794215527453856,
+    "img": null
+  },
+  {
+    "title": "Montmartre",
+    "address": "11 rue du Faubourg Montmartre, 75009 Paris",
+    "lat": 48.87221675499923,
+    "lng": 2.3426591881580654,
+    "img": null
+  },
+  {
+    "title": "Place Jean Jaurès",
+    "address": "5 place Jean Jaurès, 81100 Castres",
+    "lat": 43.60519738932674,
+    "lng": 2.2420851184774673,
+    "img": null
+  },
+  {
+    "title": "Forum",
+    "address": "85 avenue de la Légion Tchèque, 64100 Bayonne",
+    "lat": 43.49348977706573,
+    "lng": -1.4934541646200168,
+    "img": null
+  },
+  {
+    "title": "Avenue de Paris",
+    "address": "230 Avenue de Paris, 82000 Montauban",
+    "lat": 44.02686438527061,
+    "lng": 1.3666129671787715,
+    "img": null
+  },
+  {
+    "title": "Sicard",
+    "address": "9 rue Sicard, 33000 Bordeaux",
+    "lat": 44.85179780323236,
+    "lng": -0.5718072198463302,
+    "img": null
+  },
+  {
+    "title": "Pas St Georges",
+    "address": "9 rue du Pas St Georges, 33000 Bordeaux",
+    "lat": 44.83996967866054,
+    "lng": -0.5721573149843019,
+    "img": null
+  },
+  {
+    "title": "Mouguerre",
+    "address": "24 Avenue Paul Gellos, 64990 Mouguerre",
+    "lat": 43.488213201042505,
+    "lng": -1.4335860736572335,
+    "img": null
+  },
+  {
+    "title": "Haussman",
+    "address": "11 Bis Boulevard Haussmann, 75009 Paris",
+    "lat": 48.87244686604694,
+    "lng": 2.3363463815665444,
+    "img": null
+  },
+  {
+    "title": "Bordeaux Ravezies",
+    "address": "2 places Ravezies, 33000 Bordeaux",
+    "lat": 44.865482538765136,
+    "lng": -0.5761654879826839,
+    "img": null
+  },
+  {
+    "title": "Paris De Sevres",
+    "address": "139 Rue de Sèvres, 75006 Paris",
+    "lat": 48.8471376059584,
+    "lng": 2.3174885508782026,
+    "img": null
+  },
+  {
+    "title": "Bondues Rav'n Park",
+    "address": "Rond-Point des Ravennes, 59910 Bondues",
+    "lat": 50.722350446974886,
+    "lng": 3.1287962258598343,
+    "img": null
+  },
+  {
+    "title": "Toulouse Bayard",
+    "address": "13 rue Bayard, 31000 Toulouse",
+    "lat": 43.608999358494486,
+    "lng": 1.4476498118054297,
+    "img": null
+  },
+  {
+    "title": "Palmito",
+    "address": "7 rue du Port Vieux, 64200 Biarritz",
+    "lat": 43.48224985183465,
+    "lng": -1.5657579034039044,
+    "img": null
+  },
+  {
+    "title": "Lille Nationale",
+    "address": "68 rue Nationale, 59000 Lille",
+    "lat": 50.63626395217771,
+    "lng": 3.060315185795286,
+    "img": null
+  },
+  {
+    "title": "Paris Aboukir",
+    "address": "74 rue d'Aboukir, 75002 Paris",
+    "lat": 48.86762869313085,
+    "lng": 2.3469337380146653,
+    "img": null
+  },
+  {
+    "title": "Toulouse Gabriel Péri",
+    "address": "19 rue Gabriel Péri, 31000 Toulouse",
+    "lat": 43.60602823984741,
+    "lng": 1.4527676082597267,
+    "img": null
+  },
+  {
+    "title": "Lille St Venant",
+    "address": "177 Avenue Charles St Venant, 59000 Lille",
+    "lat": 50.63387997664196,
+    "lng": 3.070564126467166,
+    "img": null
+  },
+  {
+    "title": "Bordeaux Bacalan",
+    "address": "Quai de Bacalan Hangar 18, 33300 Bordeaux",
+    "lat": 44.85594989940653,
+    "lng": -0.5621785220896878,
+    "img": null
+  },
+  {
+    "title": "Paris Ledru Rollin",
+    "address": "45 Avenue Ledru Rollin, 75012 Paris",
+    "lat": 48.848019956381,
+    "lng": 2.370999962561316,
+    "img": null
+  },
+  {
+    "title": "Hoover",
+    "address": "323 boulevard du Président Hoover, 59000 Lille",
+    "lat": 50.62838194147034,
+    "lng": 3.0789719606460677,
+    "img": null
+  },
+  {
+    "title": "Lascrosses",
+    "address": "20 B Bd Lascrosses, 31000 Toulouse",
+    "lat": 43.609569300279816,
+    "lng": 1.4311165447529801,
+    "img": null
+  },
+  {
+    "title": "Victoire",
+    "address": "91 Rue de la Victoire, 75009 Paris",
+    "lat": 48.87494207396233,
+    "lng": 2.330958710402537,
+    "img": null
+  },
+  {
+    "title": "Dissard",
+    "address": "14 rue Marie-Louise Dissard, 31000 Toulouse",
+    "lat": 43.60361816888859,
+    "lng": 1.3653798812594982,
+    "img": null
+  },
+  {
+    "title": "Tilleul",
+    "address": "Zone Arsenal – Av. des Tilleuls, 65000 Tarbes",
+    "lat": 43.242786565767815,
+    "lng": 0.07883438123944468,
+    "img": null
+  },
+  {
+    "title": "Lazare Carnot",
+    "address": "12 boulevard Lazare Carnot, 31000 Toulouse",
+    "lat": 43.60183795164893,
+    "lng": 1.452268311441473,
+    "img": null
+  },
+  {
+    "title": "Auch - Libération",
+    "address": "12 Place de la Libération, 32000 Auch",
+    "lat": 43.647091740048616,
+    "lng": 0.5843615966052806,
+    "img": null
+  },
+  {
+    "title": "Valenciennes - Macarez",
+    "address": "34b Rue Ernest Macarez, 59000 Valenciennes",
+    "lat": 50.37136678702106,
+    "lng": 3.5351120816586876,
+    "img": null
+  },
+  {
+    "title": "Saint-Denis - Seine",
+    "address": "52 Allée de Seine, 93200 Saint-Denis",
+    "lat": 48.9244704456959,
+    "lng": 2.337596381522361,
+    "img": null
+  },
+  {
+    "title": "Pau - Carnot",
+    "address": "15 Rue Carnot, 64000 Pau",
+    "lat": 43.299517133453676,
+    "lng": -0.3702607284874081,
+    "img": null
+  },
+  {
+    "title": "Mérignac - Verdun",
+    "address": "500 avenue de Verdun, 33700 Mérignac",
+    "lat": 44.841266853639056,
+    "lng": -0.6463206869148441,
+    "img": null
+  },
+  {
+    "title": "Bordeaux Tri Postal",
+    "address": "11 rue du Tri Postal, 33800 Bordeaux",
+    "lat": 44.820374,
+    "lng": -0.552885,
+    "img": null
+  },
+  {
+    "title": "Boulogne - Lefaucheux",
+    "address": "80 av. Pierre Lefaucheux, 92100 Boulogne-Billancourt",
+    "lat": 48.827248,
+    "lng": 2.23511,
+    "img": null
+  },
+  {
+    "title": "Paris - Rochechouart",
+    "address": "26 Rue Marguerite de Rochechouart, 75009 Paris",
+    "lat": 48.878183,
+    "lng": 2.345011,
+    "img": null
+  },
+  {
+    "title": "Toulouse - Rempart Saint-Étienne",
+    "address": "51b Rue du Rempart Saint-Étienne, 31000 Toulouse",
+    "lat": 43.603143,
+    "lng": 1.449447,
+    "img": null
+  },
+  {
+    "title": "Tarbes - Foch",
+    "address": "57 Rue Maréchal Foch, 65000 Tarbes",
+    "lat": 43.231887,
+    "lng": 0.077245,
+    "img": null
+  },
+  {
+    "title": "Caussade",
+    "address": "Lieu-dit \"Le Champs Grands\", 82300 Caussade",
+    "lat": 44.150224,
+    "lng": 1.52617,
+    "img": null
+  },
+  {
+    "title": "Toulouse - Romiguières",
+    "address": "3 rue Jean-Antoine Romiguières, 31000 Toulouse",
+    "lat": 43.604666,
+    "lng": 1.441331,
+    "img": null
+  }
+]
